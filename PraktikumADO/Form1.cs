@@ -120,7 +120,7 @@ namespace PraktikumADO
             }
         }
 
-        private void btnUpdateMhs_Click(object sender, EventArgs e)
+        private void btnUpdateMK_Click(object sender, EventArgs e)
         {
 
         }
