@@ -62,5 +62,10 @@ namespace PraktikumADO
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void btnHitungMK_Click(object sender, EventArgs e)
+        {
+            
+        }
     }
 }
