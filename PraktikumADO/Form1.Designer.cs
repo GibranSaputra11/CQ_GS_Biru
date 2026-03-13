@@ -35,6 +35,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.txtHasil = new System.Windows.Forms.TextBox();
             this.btnHitungDsn = new System.Windows.Forms.Button();
+            this.btnUpdateMhs = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnConnect
@@ -96,7 +97,7 @@
             // 
             // btnHitungDsn
             // 
-            this.btnHitungDsn.Location = new System.Drawing.Point(240, 385);
+            this.btnHitungDsn.Location = new System.Drawing.Point(239, 376);
             this.btnHitungDsn.Name = "btnHitungDsn";
             this.btnHitungDsn.Size = new System.Drawing.Size(110, 34);
             this.btnHitungDsn.TabIndex = 6;
@@ -104,11 +105,22 @@
             this.btnHitungDsn.UseVisualStyleBackColor = true;
             this.btnHitungDsn.Click += new System.EventHandler(this.btnHitungDsn_Click);
             // 
+            // btnUpdateMhs
+            // 
+            this.btnUpdateMhs.Location = new System.Drawing.Point(388, 376);
+            this.btnUpdateMhs.Name = "btnUpdateMhs";
+            this.btnUpdateMhs.Size = new System.Drawing.Size(110, 34);
+            this.btnUpdateMhs.TabIndex = 7;
+            this.btnUpdateMhs.Text = "Update Mhs";
+            this.btnUpdateMhs.UseVisualStyleBackColor = true;
+            this.btnUpdateMhs.Click += new System.EventHandler(this.btnUpdateMhs_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnUpdateMhs);
             this.Controls.Add(this.btnHitungDsn);
             this.Controls.Add(this.txtHasil);
             this.Controls.Add(this.label1);
@@ -132,6 +144,7 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox txtHasil;
         private System.Windows.Forms.Button btnHitungDsn;
+        private System.Windows.Forms.Button btnUpdateMhs;
     }
 }
 

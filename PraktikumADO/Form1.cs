@@ -119,5 +119,10 @@ namespace PraktikumADO
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void btnUpdateMhs_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
