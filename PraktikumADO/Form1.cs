@@ -26,5 +26,20 @@ namespace PraktikumADO
                 "Data Source=gibran-laptop; Initial Catalog=DBAkademikADO; Integrated Security=True"
                 );
         }
+
+        private void btnConnect_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Koneksi();
+                conn.Open();
+                MessageBox.Show("Koneksi Ke database Berhasil");
+                conn.Close();
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+        }
     }
 }
