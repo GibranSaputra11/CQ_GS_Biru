@@ -19,5 +19,12 @@ namespace PraktikumADO
         {
             InitializeComponent();
         }
+
+        private void Koneksi()
+        {
+            conn = new SqlConnection(
+                "Data Source=gibran-laptop; Initial Catalog=DBAkademikADO; Integrated Security=True"
+                );
+        }
     }
 }
